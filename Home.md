@@ -1,1 +1,1 @@
-Welcome to the combo wiki!
+_(documentation is not accomplished)_
