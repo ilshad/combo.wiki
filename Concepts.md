@@ -4,7 +4,7 @@ Here is listing of are all concepts in Combo. They answer to questions:
 * how elements of the structure react to each other? (`behavior`)
 * how to render this structure? Maybe simply iterate over units and render them as children of `div` or make some additional `div` tags wrapping some units? (`layout`)
 * how to initiate state of combo component? (`initialization`)
-* how to update state after combo component has been mounted? (`extern`)
+* how to update state when combo component has been mounted? (`extern`)
 * how to return state from combo to the app? (`commit`)
 
 ```clojure
